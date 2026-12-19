@@ -54,7 +54,7 @@ a{color:inherit}
 @keyframes rise{to{opacity:1;transform:none}}
 .cover-foot{position:absolute;bottom:26px;inset-inline:0;font-family:var(--ar);font-size:10px;letter-spacing:.4em;color:var(--muted);
   opacity:0;animation:rise .6s ease-out 1.7s both}
-.cover-rule{width:1px;height:46px;background:var(--rule);margin:34px auto 0}
+.cover-rule-old{width:1px;height:46px;background:var(--rule);margin:34px auto 0}
 
 /* reveal on scroll */
 .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
@@ -134,7 +134,8 @@ section{position:relative}
 /* also */
 .also{padding:12vh 0;border-top:1px solid var(--rule)}
 .also h2{font-family:var(--serif);font-size:clamp(30px,4.4vw,58px);line-height:1.15;margin:0 0 8px}
-.also .sub{font-family:var(--ar);font-size:13px;letter-spacing:.16em;color:var(--muted);margin:0 0 40px}
+.also .sub{margin:0 0 4px;font-family:var(--ar);font-size:13px;letter-spacing:.16em;color:var(--muted)}
+.also .sub:last-of-type{margin-bottom:38px}
 .logos{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .logos img{width:clamp(78px,22vw,118px);aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--rule);padding:12px;filter:grayscale(1);opacity:.85;transition:.3s}
 .logos img:hover{filter:none;opacity:1}
@@ -177,7 +178,6 @@ section{position:relative}
   <p class="cname">MUSTAFA MAHMOUD</p>
   <p class="croles">CONTENT STRATEGIST · CONTENT MARKETER · CONTENT LEAD</p>
   <p class="csub" dir="ltr">5+ years across the Egyptian, Gulf and global markets</p>
-  <div class="cover-rule"></div>
 </section>
 
 <section class="intro" id="top">
@@ -195,7 +195,6 @@ section{position:relative}
 
 <section class="work" id="work">
   <div class="wrap">
-    <div class="sec-head"><div class="rule"></div></div>
     
     <article class="case" id="case-01">
       <div class="case-top">
